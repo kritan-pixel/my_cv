@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kritan Shrestha</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+            background-color: #f2f2f2;
+        }
+
+        .container {
+            background-color: white;
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        header {
+            position: relative;
+            padding: 10px;
+        }
+
+        .photo {
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+        }
+
+        h2 {
+            background-color: lightgray;
+            padding: 5px;
+            font-size: 18px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid gray;
+            padding: 8px;
+            text-align: left;
+        }
+
+        .projects, .skills {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        input, textarea {
+            width: 95%;
+            padding: 8px;
+            margin: 5px 0 12px;
+        }
+
+        @media (max-width: 600px) {
+            .photo {
+                position: static;
+                display: block;
+                margin: auto;
+            }
+
+            header {
+                text-align: center;
+            }
+
+            .projects, .skills {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <img src="https://media.licdn.com/dms/image/v2/D5603AQEf3Y_y9WZ6ZA/profile-displayphoto-scale_100_100/B56aKEYxnnKIAY-/0/1797517418670?e=1799280000&v=beta&t=V4S09EPQLGzX_KOvJjVrM_imj31iReM5GhpGbESXa30" class="photo" alt="My Photo">
+
+        <h1>KRITAN SHRESTHA</h1>
+
+        <p>
+            Kalanki |
+            kritanshrestha055@gmail.com |
+            9744257001
+        </p>
+
+        <h3>COMPUTER ENGINEERING STUDENT</h3>
+
+        <p>
+            Enthusiastic Computer Engineering student passionate about
+            coding and technology, looking to gain hands-on experience
+            and build impactful solutions.
+        </p>
+    </header>
+
+    <section>
+        <h2>PROJECTS</h2>
+
+        <div class="projects">
+
+            <div>
+                <h3>Digital Menu System</h3>
+                <ul>
+                    <li>Developed a digital menu system using OOP concepts.</li>
+                    <li>Designed classes for menu display and order processing.</li>
+                </ul>
+
+                <h3>Dawai Data</h3>
+                <ul>
+                    <li>Developed a medicine data management system using Django, HTML, JavaScript and Figma.</li>
+                </ul>
+
+                <h3>Bus Reservation System</h3>
+                <ul>
+                    <li>Created a console-based reservation system using C++.</li>
+                </ul>
+
+                <h3>Ping-Pong Game</h3>
+                <ul>
+                    <li>Developed a ping-pong game using Unity.</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Movie Recommendation System</h3>
+                <ul>
+                    <li>Built a movie recommendation system using Kaggle datasets.</li>
+                </ul>
+
+                <h3>Nagarik Hospital</h3>
+                <ul>
+                    <li>Designed a healthcare mobile app prototype using Figma.</li>
+                </ul>
+
+                <h3>Good Web</h3>
+                <ul>
+                    <li>Developed a website to monitor children's screen time.</li>
+                </ul>
+
+                <h3>Water Level Measuring System</h3>
+                <ul>
+                    <li>Built a water monitoring system using sensors, LEDs and a buzzer.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>ACHIEVEMENTS & PARTICIPATION</h2>
+
+        <ul>
+            <li>Won UI/UX Competition organized by Engineer Vlogs.</li>
+            <li>Participated in Orbit Expo 2.0 Hackathon.</li>
+            <li>Participated in Hackathon by Code for Nepal.</li>
+            <li>Participated in Ideathon organized by Microsoft.</li>
+            <li>Received Best Problem-Solving recognition in a hackathon.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>SKILLS</h2>
+
+        <div class="skills">
+            <div>
+                <h3>Soft Skills</h3>
+                <ol>
+                    <li>Time Management</li>
+                    <li>Problem Solving</li>
+                    <li>Teamwork</li>
+                    <li>Adaptability</li>
+                    <li>Communication</li>
+                </ol>
+            </div>
+
+            <div>
+                <h3>Hard Skills</h3>
+                <ol>
+                    <li>Python, C, C++</li>
+                    <li>HTML and CSS</li>
+                    <li>Figma and Canva</li>
+                    <li>Unity 2D</li>
+                    <li>Basic Django</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>EDUCATION</h2>
+
+        <table>
+            <tr>
+                <th>College / School</th>
+                <th>Level</th>
+                <th>Year</th>
+                <th>Major</th>
+            </tr>
+
+            <tr>
+                <td>Sagarmatha Engineering College</td>
+                <td>Bachelor</td>
+                <td>2024-2028</td>
+                <td>Computer Engineering</td>
+            </tr>
+
+            <tr>
+                <td>SOS Herman Gmeiner</td>
+                <td>+2</td>
+                <td>2022-2024</td>
+                <td>Bio-Science</td>
+            </tr>
+
+            <tr>
+                <td>Orchid Secondary School</td>
+                <td>School</td>
+                <td>2010-2022</td>
+                <td>General</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>CERTIFICATIONS</h2>
+
+        <ul>
+            <li>3D Design and Rendering</li>
+            <li>Network Defense Fundamentals</li>
+            <li>Graphic Design using Canva</li>
+            <li>AI and Cyber Security</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>WORKSHOPS & TRAINING</h2>
+
+        <ul>
+            <li>Jira Workshop by Delta Dynamics</li>
+            <li>Git and GitHub Workshop by COESIS</li>
+            <li>UI/UX Design Workshop by COESIS</li>
+            <li>ZIST Workshop by COESIS</li>
+            <li>Arduino Workshop by SESIS</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>HOBBIES & INTERESTS</h2>
+
+        <ul>
+            <li>Gaming</li>
+            <li>Playing Guitar</li>
+            <li>Sports</li>
+            <li>Travelling</li>
+            <li>Designing</li>
+            <li>Learning Technologies</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>LANGUAGES</h2>
+
+        <ul>
+            <li>English</li>
+            <li>Nepali</li>
+            <li>Hindi</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>REFERENCE</h2>
+
+        <p><b>Dakshina Shrestha</b></p>
+        <p>Principal, Sagarmatha Engineering College</p>
+        <p>Email: dakshina.shrestha@sagarmatha.edu.np</p>
+        <p>Phone: 9851328751</p>
+    </section>
+
+    <section>
+        <h2>RESPONSE FORM</h2>
+
+        <form>
+            <label>Name:</label><br>
+            <input type="text" placeholder="Enter your name" required>
+
+            <br>
+
+            <label>Email:</label><br>
+            <input type="email" placeholder="Enter your email" required>
+
+            <br>
+
+            <label>Phone Number:</label><br>
+            <input type="number" placeholder="Enter phone number">
+
+            <br>
+
+            <label>Message:</label><br>
+            <textarea rows="4" placeholder="Write your message"></textarea>
+
+            <br>
+
+            <button type="submit"
+                style="background-color: black; color: white; padding: 10px 20px;">
+                Submit
+            </button>
+        </form>
+    </section>
+
+
+    <footer>
+        <p align="center">© 2026 Kritan Shrestha</p>
+    </footer>
+
+</div>
+</body>
+</html>
